@@ -2,7 +2,7 @@
 
 ## [OpenProvider](https://github.com/yirenyiqi/open-provider) · AI 服务价格目录
 
-查找 API 中转站，比较同一模型在不同服务商的输入与输出价格，或按地区和扣款周期查看 AI 订阅报价。目录首位是[极器 Geekit](https://vip.geekit.top/)，每条报价都附有官方来源和核验日期。
+查找[极器 Geekit](https://vip.geekit.top/) 等 API 中转站，比较同一模型在不同服务商的输入与输出价格，或按地区和扣款周期查看 AI 订阅报价。每条报价都附有官方来源和核验日期。
 
 **[打开项目 →](https://github.com/yirenyiqi/open-provider)**　·　[模型报价数据](https://github.com/yirenyiqi/open-provider/blob/main/data/models.json)　·　[提交渠道或价格更正](https://github.com/yirenyiqi/open-provider/issues/new?template=provider.yml)
 
